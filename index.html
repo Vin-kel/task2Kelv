@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bayucaraka Gallery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#17437d;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+
+.navbar{
+    position:sticky;
+    top:20px;
+    z-index:1000;
+
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 30px;
+
+    border-radius:14px;
+
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+
+    box-shadow:0 8px 30px rgba(0,0,0,0.2);
+}
+
+.logo{
+    font-weight:700;
+    font-size:1.5rem;
+    color:#ffffff;
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:#ffd60a;
+    transition:0.3s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.hero{
+    text-align:center;
+    padding:120px 20px 60px;
+}
+
+.hero h1{
+    font-size:3.2rem;
+    margin-bottom:10px;
+}
+
+.hero h1 span{
+    background:linear-gradient(90deg,#4cc9f0,#ffd60a);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    max-width:650px;
+    margin:auto;
+    opacity:0.8;
+    font-weight:300;
+}
+
+.gallery{
+    padding:60px 0 100px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:28px;
+}
+
+.card{
+    position:relative;
+    overflow:hidden;
+    border-radius:16px;
+}
+
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    display:block;
+
+    transition:0.6s;
+}
+
+.card:hover img{
+    transform:scale(1.1);
+}
+
+.overlay{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+
+    padding:20px;
+
+    background:linear-gradient(
+        transparent,
+        rgba(0,0,0,0.85)
+    );
+
+    transform:translateY(100%);
+    transition:0.4s;
+}
+
+.card:hover .overlay{
+    transform:translateY(0);
+}
+
+.overlay h3{
+    margin:0;
+    color:#ffd60a;
+}
+
+.overlay p{
+    margin:5px 0 0;
+    font-size:0.9rem;
+    opacity:0.85;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Bayucaraka</div>
+
+    <div class="nav-links">
+        <a href="#">About</a>
+        <a href="https://bayucaraka-its.com/">Official Site</a>
+        <a href="https://www.instagram.com/bayucaraka.its">Our Instagram</a>
+    </div>
+</div>
+
+
+<section class="hero container">
+    <h1>Tim Riset <span>Bayucaraka</span></h1>
+
+    <p>
+        Galeri dari UAV research team Bayucaraka. 
+    </p>
+</section>
+
+
+<section class="gallery container">
+
+    <div class="card">
+        <img src="drone.png">
+        <div class="overlay">
+            <h3>VTOL</h3>
+            <p>Vertical Takeoff/Landing drone karya divisi VTOL</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="Krti.png">
+        <div class="overlay">
+            <h3>KRTI</h3>
+            <p>Kompetisi yang diikuti dari tim kami</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="racingplane.png">
+        <div class="overlay">
+            <h3>PALKONJET</h3>
+            <p>Nothing but fast</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="Tabebuya.png">
+        <div class="overlay">
+            <h3>TABEBUYA Airframe</h3>
+            <p>Effisien dan Tahan Banting</p>
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>
